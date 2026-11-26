@@ -1,4 +1,4 @@
-from almacenamientoUsuarios import AlmacenamientoUsuarios
+from .almacenamientoUsuarios import AlmacenamientoUsuarios
 
 # Decorator
 class AlmacenamientoConRegistro(AlmacenamientoUsuarios):

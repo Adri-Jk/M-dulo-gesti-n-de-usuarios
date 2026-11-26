@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
-from almacenamientoLista import AlmacenamientoLista
-from almacenamientoArchivo import AlmacenamientoArchivo
+from .almacenamientoLista import AlmacenamientoLista
+from .almacenamientoArchivo import AlmacenamientoArchivo
 
 # Factory method
 class FabricaAlmacenamiento(ABC):
